@@ -1,0 +1,23 @@
+{
+  "name": "astro-bidi-marks",
+  "version": "1.0.0",
+  "description": "Keeps .com, C++, @names and phone numbers in the right order on Arabic, Hebrew, Persian and Urdu pages of an Astro site.",
+  "type": "module",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./marks": { "types": "./marks.d.ts", "default": "./marks.js" }
+  },
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts", "marks.js", "marks.d.ts", "picture.png"],
+  "sideEffects": false,
+  "engines": { "node": ">=20.12" },
+  "scripts": { "test": "node --test" },
+  "peerDependencies": { "astro": ">=5" },
+  "devDependencies": { "astro": "^7.4.8" },
+  "keywords": ["withastro", "astro-integration", "accessibility", "i18n", "rtl", "bidi", "arabic", "hebrew", "persian", "urdu"],
+  "homepage": "https://arabyhost.com/en/guides/astro-arabic-rtl/",
+  "repository": { "type": "git", "url": "git+https://github.com/arabyhost/astro-bidi-marks.git" },
+  "bugs": "https://github.com/arabyhost/astro-bidi-marks/issues",
+  "author": "ArabyHost <support@arabyhost.com> (https://arabyhost.com/en/)",
+  "license": "MIT"
+}
